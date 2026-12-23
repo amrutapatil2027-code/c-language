@@ -7,7 +7,19 @@ int factorial(int x){
     return fact;
 }
 
-int main{
-    int factorial(5);
+int main(){
+    int result= factorial(5);
+    printf("%d",result);
+    return 0;
     
 }
+
+
+
+
+
+
+
+
+
+

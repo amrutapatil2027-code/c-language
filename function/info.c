@@ -1,0 +1,2 @@
+// we can not do swapping numbers by pass by value bcz variables in the main function are differnt from the fun definition 
+// we actually pass the value of variables to fun definition from main function we don't pass the a and b variable so when swapping of numbers done in fun definition but the actual parameters in the man fun remains same 
